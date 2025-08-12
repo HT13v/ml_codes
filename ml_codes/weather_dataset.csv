@@ -1,0 +1,15 @@
+Outlook,Temperature,Humidity,Windy,Play
+sunny,hot,high,False,NO
+sunny,hot,high,True,NO
+overcast,hot,high,False,YES
+rainy,mild,high,False,YES
+rainy,cool,normal,False,YES
+rainy,cool,normal,True,NO
+overcast,cool,normal,True,YES
+sunny,mild,high,False,NO
+sunny,cool,normal,False,YES
+rainy,mild,normal,False,YES
+sunny,mild,normal,True,YES
+overcast,mild,high,True,YES
+overcast,hot,normal,False,YES
+rainy,mild,high,True,NO
